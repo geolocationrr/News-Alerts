@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Live tracker of payment processor breaches, AI agent swarm attacks and data breaches, so people can stay vigilant.">
+<title>Breach Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: masthead + live stats + ticker, then a wide feed beside a sticky rail; one column on phones. */
+:root {
+  --bg: #070707; --surface: #0f0e0c; --surface-2: #161410; --line: #2a2519;
+  --fg: #ede7d6; --muted: #9a927c; --gold: #d4af37; --gold-hi: #f1d589; --gold-dim: #8a6f1f;
+  --crit: #e5584d; --info: #7f8a99;
+  --display: "Syne", "Helvetica Neue", Arial, sans-serif;
+  --body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px;
+  background-image: radial-gradient(900px 380px at 85% -80px, rgba(212,175,55,.10), transparent 70%); background-repeat: no-repeat; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.mast { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 28px 0 22px; border-bottom: 1px solid var(--line); }
+.kicker { font-family: var(--mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 10px; }
+.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); animation: pulse 2s infinite; }
+.pulse.stale { background: var(--info); animation: none; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(212,175,55,.6); } 70%, 100% { box-shadow: 0 0 0 10px rgba(212,175,55,0); } }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(34px, 6vw, 60px); line-height: 1; letter-spacing: -.02em; margin: 10px 0 0; text-wrap: balance;
+  background: linear-gradient(100deg, var(--gold-hi), var(--gold) 55%, var(--gold-dim)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.clock { text-align: right; font-family: var(--mono); font-size: 12px; color: var(--muted); line-height: 1.7; }
+.clock b { display: block; font-weight: 500; font-size: 20px; color: var(--fg); letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 22px; }
+.stat { background: var(--surface); padding: 18px 18px 16px; min-width: 0; }
+.stat .n { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 3.4vw, 40px); color: var(--gold-hi); line-height: 1.05; font-variant-numeric: tabular-nums; }
+.stat .l { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+
+.ticker { margin-top: 14px; border-block: 1px solid var(--line); overflow: hidden; position: relative; min-height: 40px; }
+.ticker::before, .ticker::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40px; z-index: 1; pointer-events: none; }
+.ticker::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
+.ticker::after { right: 0; background: linear-gradient(270deg, var(--bg), transparent); }
+.track { display: flex; width: max-content; gap: 44px; padding: 10px 0; animation: slide 80s linear infinite; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.track span { white-space: nowrap; }
+.track em { font-style: normal; color: var(--gold); margin-right: 8px; }
+@keyframes slide { to { transform: translateX(-50%); } }
+
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 26px 0 18px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+.chip { font: 600 12.5px var(--body); color: var(--muted); background: transparent; border: 1px solid var(--line); padding: 7px 14px; border-radius: 999px; cursor: pointer; transition: color .15s, border-color .15s, background .15s; }
+.chip:hover { color: var(--fg); border-color: var(--gold-dim); }
+.chip[aria-pressed="true"] { color: #0a0a0a; background: var(--gold); border-color: var(--gold); }
+.chip .c { font-family: var(--mono); font-weight: 500; opacity: .75; margin-left: 6px; }
+.search { font: 400 13.5px var(--body); color: var(--fg); background: var(--surface); border: 1px solid var(--line); padding: 9px 14px; border-radius: 8px; width: min(100%, 280px); }
+.search::placeholder { color: var(--muted); }
+
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: start; }
+.feed { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.sect { font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 10px 0 0; display: flex; align-items: center; gap: 12px; }
+.sect::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.card { background: var(--surface); border: 1px solid var(--line); padding: 18px 20px 16px 22px; position: relative; min-width: 0; transition: border-color .15s, background .15s; }
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--sev, var(--info)); }
+.card:hover { border-color: var(--gold-dim); background: var(--surface-2); }
+.card.crit { --sev: var(--crit); } .card.elev { --sev: var(--gold); }
+.card.wire { padding-block: 13px; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.sev { padding: 2px 8px; border: 1px solid currentColor; font-size: 10.5px; }
+.sev.crit { color: var(--crit); } .sev.elev { color: var(--gold); } .sev.info { color: var(--info); }
+.age { margin-left: auto; font-variant-numeric: tabular-nums; }
+.card h2 { font-family: var(--display); font-weight: 700; font-size: 19px; line-height: 1.25; margin: 10px 0 6px; text-wrap: balance; }
+.card.wire h2 { font-size: 16px; margin: 8px 0 0; }
+.card h2 a { text-decoration: none; }
+.card h2 a:hover { color: var(--gold-hi); }
+.card p { margin: 0; color: #cfc8b4; max-width: 68ch; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.facts li { font-family: var(--mono); font-size: 11.5px; color: var(--gold-hi); background: rgba(212,175,55,.08); border: 1px solid rgba(212,175,55,.22); padding: 3px 9px; }
+.src { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold-dim); }
+.src:hover { color: var(--gold-hi); }
+.empty { padding: 40px 20px; border: 1px dashed var(--line); color: var(--muted); text-align: center; }
+.more { align-self: center; font: 600 13px var(--body); color: var(--gold); background: transparent; border: 1px solid var(--gold-dim); padding: 10px 22px; cursor: pointer; }
+.more:hover { background: rgba(212,175,55,.08); }
+
+.rail { display: flex; flex-direction: column; gap: 18px; position: sticky; top: 16px; min-width: 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); padding: 18px; }
+.panel h3 { margin: 0 0 14px; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.bars { display: flex; flex-direction: column; gap: 11px; }
+.bar .row { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 4px; gap: 8px; }
+.bar .row span:last-child { font-family: var(--mono); color: var(--muted); }
+.bar .rail-bg { height: 6px; background: #1b1810; }
+.bar .fill { height: 100%; background: linear-gradient(90deg, var(--gold-dim), var(--gold-hi)); width: 0; transition: width .6s ease; }
+.tips { margin: 0; padding-left: 18px; font-size: 13px; color: #cfc8b4; display: flex; flex-direction: column; gap: 8px; }
+.note { font-size: 12.5px; color: var(--muted); margin: 0; }
+footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); max-width: 90ch; }
+
+@media (max-width: 960px) { .cols { grid-template-columns: minmax(0, 1fr); } .rail { position: static; } }
+@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .clock { text-align: left; } .age { margin-left: 0; } .card { padding: 16px 16px 14px 18px; } }
+@media (prefers-reduced-motion: reduce) { .track, .pulse { animation: none; } .bar .fill { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div>
+      <div class="kicker"><span class="pulse" id="pulse" aria-hidden="true"></span><span id="status">Connecting to the wire</span></div>
+      <h1>Breach Watch</h1>
+    </div>
+    <div class="clock">
+      <b id="clock">--:--:--</b>
+      <span id="tz"></span><br>
+      <span id="updated">Waiting for data</span>
+    </div>
+  </header>
+
+  <section class="stats" aria-label="Live figures">
+    <div class="stat"><div class="n" id="s1">0</div><div class="l">stories in the last 24 hours</div></div>
+    <div class="stat"><div class="n" id="s2">0</div><div class="l">stories in the last 7 days</div></div>
+    <div class="stat"><div class="n" id="s3">0</div><div class="l">payment-related this week</div></div>
+    <div class="stat"><div class="n" id="s4">0</div><div class="l">AI-attack stories this week</div></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+  <div class="controls">
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <input class="search" id="q" type="search" placeholder="Search headlines, vendors, numbers" aria-label="Search">
+  </div>
+
+  <div class="cols">
+    <main class="feed" id="feed" aria-live="polite"></main>
+    <aside class="rail">
+      <div class="panel"><h3>Coverage by category</h3><div class="bars" id="bars"></div></div>
+      <div class="panel">
+        <h3>If your card may be affected</h3>
+        <ul class="tips">
+          <li>Check statements and set up transaction alerts.</li>
+          <li>Ask your card issuer to replace the card if it was named in a breach.</li>
+          <li>Use virtual or wallet-based card numbers for online checkout.</li>
+          <li>Treat emails about a breach with care. Go to the company's site yourself.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>The pattern</h3>
+        <p class="note">Many breaches never touch the brand's own systems. Attackers come in through a payments partner, review platform or hosting vendor, and AI agents let one operator sweep many of them at once.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    Headlines are collected automatically from public security news feeds and link to the original reporting. Featured items are hand-picked and paraphrased from the linked sources. Nothing here is independently verified. If you think your data was exposed, contact the company and your card issuer directly.
+  </footer>
+</div>
+
+<script>
+(function () {
+  var CATS = { payments: "Payments", ai: "AI swarms", breach: "Breaches", cloud: "Cloud & identity" };
+  var SEV = { crit: "Critical", elev: "Elevated", info: "Context" };
+  var REFRESH_MS = 5 * 60 * 1000;
+  var WIRE_PAGE = 25;
+  var state = { cat: "all", q: "", wireShown: WIRE_PAGE, featured: [], wire: [], updated: null };
+  var feed = document.getElementById("feed");
+
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function safeUrl(u) { return typeof u === "string" && /^https:\/\//.test(u) ? u : null; }
+  function ms(iso) { return /T/.test(iso) ? new Date(iso).getTime() : new Date(iso + "T12:00:00").getTime(); }
+  function age(iso) {
+    var mins = Math.floor((Date.now() - ms(iso)) / 60000);
+    if (mins < 1) return "just now";
+    if (mins < 60) return mins + "m ago";
+    var h = Math.floor(mins / 60);
+    if (h < 24) return h + "h ago";
+    var d = Math.floor(h / 24);
+    if (d < 60) return d + "d ago";
+    return Math.round(d / 30) + "mo ago";
+  }
+  function fmt(iso) { return new Date(ms(iso)).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }); }
+  function hay(it) { return (it.title + " " + (it.body || "") + " " + (it.facts || []).join(" ") + " " + it.source).toLowerCase(); }
+  function ok(it) {
+    if (state.cat !== "all" && it.cat !== state.cat) return false;
+    return !state.q || hay(it).indexOf(state.q) !== -1;
+  }
+
+  function all() { return state.featured.concat(state.wire); }
+
+  function metaRow(it) {
+    var m = el("div", "meta");
+    m.appendChild(el("span", "sev " + it.sev, SEV[it.sev] || "Context"));
+    m.appendChild(el("span", "", CATS[it.cat] || "Other"));
+    m.appendChild(el("span", "", it.source));
+    var a = el("span", "age", age(it.date)); a.setAttribute("data-d", it.date); m.appendChild(a);
+    return m;
+  }
+
+  function featuredCard(it) {
+    var c = el("article", "card " + it.sev);
+    c.appendChild(metaRow(it));
+    c.appendChild(el("h2", "", it.title));
+    c.appendChild(el("p", "", it.body));
+    if (it.facts && it.facts.length) { var ul = el("ul", "facts"); it.facts.forEach(function (f) { ul.appendChild(el("li", "", f)); }); c.appendChild(ul); }
+    var u = safeUrl(it.url);
+    if (u) { var s = el("a", "src", "Read: " + it.source + " ↗"); s.href = u; s.target = "_blank"; s.rel = "noopener noreferrer"; c.appendChild(s); }
+    return c;
+  }
+
+  function wireCard(it) {
+    var c = el("article", "card wire " + it.sev);
+    c.appendChild(metaRow(it));
+    var h = el("h2"); var u = safeUrl(it.url);
+    if (u) { var a = el("a", "", it.title); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer"; h.appendChild(a); } else { h.textContent = it.title; }
+    c.appendChild(h);
+    return c;
+  }
+
+  function render() {
+    feed.textContent = "";
+    var feat = state.featured.filter(ok).sort(function (a, b) { return ms(b.date) - ms(a.date); });
+    var wire = state.wire.filter(ok);
+    if (!feat.length && !wire.length) {
+      feed.appendChild(el("div", "empty", state.wire.length || state.featured.length ? "No stories match. Clear the search or pick another category." : "No data yet. The first update arrives within about 30 minutes of setup."));
+      return;
+    }
+    if (wire.length) {
+      feed.appendChild(el("div", "sect", "Live wire"));
+      wire.slice(0, state.wireShown).forEach(function (it) { feed.appendChild(wireCard(it)); });
+      if (wire.length > state.wireShown) {
+        var b = el("button", "more", "Show more (" + (wire.length - state.wireShown) + ")"); b.type = "button";
+        b.addEventListener("click", function () { state.wireShown += WIRE_PAGE; render(); });
+        feed.appendChild(b);
+      }
+    }
+    if (feat.length) {
+      feed.appendChild(el("div", "sect", "Featured incidents"));
+      feat.forEach(function (it) { feed.appendChild(featuredCard(it)); });
+    }
+  }
+
+  function chips() {
+    var box = document.getElementById("chips"); box.textContent = "";
+    var data = all();
+    ["all"].concat(Object.keys(CATS)).forEach(function (k) {
+      var n = k === "all" ? data.length : data.filter(function (x) { return x.cat === k; }).length;
+      var b = el("button", "chip"); b.type = "button"; b.setAttribute("aria-pressed", String(state.cat === k));
+      b.appendChild(document.createTextNode(k === "all" ? "All" : CATS[k])); b.appendChild(el("span", "c", String(n)));
+      b.addEventListener("click", function () { state.cat = k; state.wireShown = WIRE_PAGE; chips(); render(); });
+      box.appendChild(b);
+    });
+  }
+
+  function bars() {
+    var box = document.getElementById("bars"); box.textContent = "";
+    var data = all();
+    var counts = Object.keys(CATS).map(function (k) { return data.filter(function (x) { return x.cat === k; }).length; });
+    var max = Math.max.apply(null, counts.concat([1]));
+    Object.keys(CATS).forEach(function (k, i) {
+      var w = el("div", "bar"), row = el("div", "row");
+      row.appendChild(el("span", "", CATS[k])); row.appendChild(el("span", "", String(counts[i])));
+      var bg = el("div", "rail-bg"), f = el("div", "fill"); bg.appendChild(f); w.appendChild(row); w.appendChild(bg); box.appendChild(w);
+      requestAnimationFrame(function () { f.style.width = Math.round(counts[i] / max * 100) + "%"; });
+    });
+  }
+
+  function stats() {
+    var data = all(), now = Date.now(), DAY = 864e5;
+    function within(it, d) { return now - ms(it.date) <= d * DAY; }
+    document.getElementById("s1").textContent = data.filter(function (x) { return within(x, 1); }).length;
+    document.getElementById("s2").textContent = data.filter(function (x) { return within(x, 7); }).length;
+    document.getElementById("s3").textContent = data.filter(function (x) { return x.cat === "payments" && within(x, 7); }).length;
+    document.getElementById("s4").textContent = data.filter(function (x) { return x.cat === "ai" && within(x, 7); }).length;
+  }
+
+  function ticker() {
+    var t = document.getElementById("track"); t.textContent = "";
+    var top = all().sort(function (a, b) { return ms(b.date) - ms(a.date); }).slice(0, 10);
+    for (var r = 0; r < 2; r++) top.forEach(function (it) {
+      var s = el("span"); s.appendChild(el("em", "", (CATS[it.cat] || "").toUpperCase())); s.appendChild(document.createTextNode(it.title)); t.appendChild(s);
+    });
+  }
+
+  function status() {
+    var u = document.getElementById("updated"), p = document.getElementById("pulse"), s = document.getElementById("status");
+    if (!state.updated) { u.textContent = "No update time yet"; return; }
+    var mins = Math.floor((Date.now() - new Date(state.updated).getTime()) / 60000);
+    var stale = mins > 180;
+    u.textContent = "Wire updated " + age(state.updated);
+    p.className = "pulse" + (stale ? " stale" : "");
+    s.textContent = stale ? "Wire is behind" : "Live";
+  }
+
+  function norm(list, featured) {
+    return (list || []).map(function (x) {
+      return featured
+        ? { title: x.title, body: x.body, facts: x.facts, source: x.source, url: x.url, date: x.date, cat: x.cat, sev: x.sev }
+        : { title: x.t, source: x.s, url: x.u, date: x.d, cat: x.c, sev: x.v };
+    }).filter(function (x) { return x.title && x.date; });
+  }
+
+  function getJSON(path) {
+    return fetch(path + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(path); return r.json(); });
+  }
+
+  function load() {
+    Promise.all([
+      getJSON("data/featured.json").catch(function () { return { items: [] }; }),
+      getJSON("data/news.json").catch(function () { return { items: [], updated: null }; })
+    ]).then(function (res) {
+      state.featured = norm(res[0].items, true);
+      state.wire = norm(res[1].items, false);
+      state.updated = res[1].updated;
+      chips(); bars(); stats(); ticker(); status(); render();
+    });
+  }
+
+  document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value.trim().toLowerCase(); state.wireShown = WIRE_PAGE; render(); });
+  document.getElementById("tz").textContent = (Intl.DateTimeFormat().resolvedOptions().timeZone) || "";
+  var clock = document.getElementById("clock");
+  setInterval(function () {
+    clock.textContent = new Date().toLocaleTimeString(undefined, { hour12: false });
+    document.querySelectorAll(".age").forEach(function (n) { n.textContent = age(n.getAttribute("data-d")); });
+    status();
+  }, 1000);
+  clock.textContent = new Date().toLocaleTimeString(undefined, { hour12: false });
+  load();
+  setInterval(load, REFRESH_MS);
+})();
+</script>
+</body>
+</html>
