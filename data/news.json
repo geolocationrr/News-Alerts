@@ -1,0 +1,206 @@
+{
+ "updated": "2026-12-02T00:17:43Z",
+ "feeds_ok": 9,
+ "items": [
+  {
+   "t": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "u": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "s": "BleepingComputer",
+   "d": "2026-12-01T21:59:05Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Canada says AI-driven attack breached its export permit system",
+   "u": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "s": "BleepingComputer",
+   "d": "2026-12-01T18:07:57Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Bipartisan lawmakers press ID verification companies on Nexus breach",
+   "u": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
+   "s": "CyberScoop",
+   "d": "2026-12-01T16:58:35Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "easyDNS Data Breach Impacts Customer Information",
+   "u": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "s": "SecurityWeek",
+   "d": "2026-12-01T13:37:38Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "u": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "s": "The Hacker News",
+   "d": "2026-12-01T12:36:27Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "u": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "s": "SecurityWeek",
+   "d": "2026-12-01T11:22:16Z",
+   "c": "cloud",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "u": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "s": "The Hacker News",
+   "d": "2026-12-01T06:26:48Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Turnitin confirms student data exposed in education platform breach",
+   "u": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-11-30T21:26:26Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "u": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-11-30T20:18:59Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "u": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "s": "Dark Reading",
+   "d": "2026-11-30T19:36:32Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "u": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "s": "The Hacker News",
+   "d": "2026-11-30T16:02:56Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "u": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "s": "The Hacker News",
+   "d": "2026-11-30T15:16:38Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers trigger password resets in College Board breach",
+   "u": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
+   "s": "Malwarebytes",
+   "d": "2026-11-30T12:16:32Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "u": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "s": "The Hacker News",
+   "d": "2026-11-27T06:04:20Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+   "u": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+   "s": "The Hacker News",
+   "d": "2026-11-26T10:57:25Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+   "u": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+   "s": "The Hacker News",
+   "d": "2026-11-25T06:50:19Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
+   "u": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+   "s": "The Hacker News",
+   "d": "2026-11-25T06:37:06Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
+   "u": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
+   "s": "The Hacker News",
+   "d": "2026-11-24T13:28:21Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
+   "u": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
+   "s": "The Hacker News",
+   "d": "2026-11-24T12:42:09Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Researchers planted secrets in AI prompts. Attackers found them",
+   "u": "https://www.malwarebytes.com/blog/ai/2026/11/researchers-planted-secrets-in-ai-prompts-attackers-found-them",
+   "s": "Malwarebytes",
+   "d": "2026-11-24T11:21:42Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Hackers leak data linked to Visa, Mastercard, and JPMorgan customers",
+   "u": "https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
+   "s": "Malwarebytes",
+   "d": "2026-11-20T12:51:36Z",
+   "c": "payments",
+   "v": "elev"
+  },
+  {
+   "t": "Second Norwegian Energy Company Breached in 2 Days",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
+   "s": "Dark Reading",
+   "d": "2026-11-19T20:14:15Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/cold-relic-turns-one-cloud-breach-into-another",
+   "s": "Dark Reading",
+   "d": "2026-11-18T21:59:46Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
+   "u": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
+   "s": "Dark Reading",
+   "d": "2026-11-17T22:34:22Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
+   "u": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
+   "s": "Dark Reading",
+   "d": "2026-11-17T18:38:37Z",
+   "c": "breach",
+   "v": "info"
+  }
+ ]
+}
