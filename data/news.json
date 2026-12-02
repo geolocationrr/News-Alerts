@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-02T00:33:15Z",
+ "updated": "2026-12-02T21:51:22Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "u": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "s": "BleepingComputer",
+   "d": "2026-12-02T21:06:22Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "GitHub: Incident with Webhooks and Actions",
+   "u": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+   "s": "GitHub",
+   "d": "2026-12-02T20:51:24Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "u": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "s": "BleepingComputer",
+   "d": "2026-12-02T19:30:57Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Foxconn confirms security breach after hackers demand $15 million",
+   "u": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "s": "BleepingComputer",
+   "d": "2026-12-02T19:28:48Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+   "u": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+   "s": "The Record",
+   "d": "2026-12-02T15:45:00Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
+   "u": "https://cybersecuritynews.com/mcp-oauth-flaws/",
+   "s": "Cyber Security News",
+   "d": "2026-12-02T14:52:59Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "u": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "s": "SecurityWeek",
+   "d": "2026-12-02T13:11:38Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "GitHub: Disruption with some GitHub services",
+   "u": "https://www.githubstatus.com/incidents/4vb3myg6142y",
+   "s": "GitHub",
+   "d": "2026-12-02T12:53:24Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "u": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "s": "SecurityWeek",
+   "d": "2026-12-02T10:55:11Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "u": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "s": "SecurityWeek",
+   "d": "2026-12-02T08:15:56Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "u": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "s": "The Hacker News",
+   "d": "2026-12-02T06:22:12Z",
+   "c": "ai",
+   "v": "elev"
+  },
   {
    "t": "GitHub: Increased latency for GitHub notifications",
    "u": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
