@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T00:17:54Z",
- "feeds_ok": 9,
+ "updated": "2026-12-02T00:33:15Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "GitHub: Increased latency for GitHub notifications",
+   "u": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
+   "s": "GitHub",
+   "d": "2026-12-01T23:12:41Z",
+   "c": "outage",
+   "v": "elev"
+  },
   {
    "t": "Docker Sandboxes bug could leak AI API keys via malicious updates",
    "u": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
@@ -11,12 +19,28 @@
    "v": "info"
   },
   {
+   "t": "GitHub: Intermittent Issues with Release Downloads",
+   "u": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+   "s": "GitHub",
+   "d": "2026-12-01T20:27:42Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
    "t": "Canada says AI-driven attack breached its export permit system",
    "u": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
    "s": "BleepingComputer",
    "d": "2026-12-01T18:07:57Z",
    "c": "ai",
    "v": "elev"
+  },
+  {
+   "t": "GitHub: Temporary degradation of Copilot Connectors (Preview)",
+   "u": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+   "s": "GitHub",
+   "d": "2026-12-01T16:59:04Z",
+   "c": "outage",
+   "v": "info"
   },
   {
    "t": "Bipartisan lawmakers press ID verification companies on Nexus breach",
@@ -107,6 +131,14 @@
    "v": "info"
   },
   {
+   "t": "GitHub: Incident with Actions",
+   "u": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+   "s": "GitHub",
+   "d": "2026-11-29T03:48:17Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
    "t": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
    "u": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
    "s": "The Hacker News",
@@ -120,6 +152,14 @@
    "s": "The Hacker News",
    "d": "2026-11-26T10:57:25Z",
    "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub: LFS degradation for some customers",
+   "u": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
+   "s": "GitHub",
+   "d": "2026-11-26T00:43:01Z",
+   "c": "outage",
    "v": "info"
   },
   {
@@ -201,6 +241,70 @@
    "d": "2026-11-17T18:38:37Z",
    "c": "breach",
    "v": "info"
+  },
+  {
+   "t": "Discord: Issues detected",
+   "u": "https://discordstatus.com/incidents/9x7ysmxtswkn",
+   "s": "Discord",
+   "d": "2026-11-17T01:00:31Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Slack: Incident: Trouble loading Slack and saving changes.",
+   "u": "https://slack-status.com/2026-11/b8bb993128ac94f5",
+   "s": "Slack",
+   "d": "2026-11-11T18:58:05Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Discord: Connectivity Issue w/ Discord's Homepage and Marketing Sites",
+   "u": "https://discordstatus.com/incidents/nrwykczfny3n",
+   "s": "Discord",
+   "d": "2026-11-09T17:05:03Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Google Cloud: RESOLVED: Multiple services were experiencing issues in the europe-west2 region.",
+   "u": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
+   "s": "Google Cloud",
+   "d": "2026-11-05T06:17:42Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Discord: Issues establishing voice call",
+   "u": "https://discordstatus.com/incidents/bg4s23tyzw6l",
+   "s": "Discord",
+   "d": "2026-10-31T21:43:44Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Discord: Issues establishing voice calls",
+   "u": "https://discordstatus.com/incidents/fyf18nfvtqm7",
+   "s": "Discord",
+   "d": "2026-10-30T16:18:51Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Slack: Incident: Slack Real-Time Connection Disruption",
+   "u": "https://slack-status.com/2026-10/58a30c7fc8aa3e80",
+   "s": "Slack",
+   "d": "2026-10-22T18:50:50Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Widespread PHP Flaw May Cause Many Site Outages Today",
+   "u": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+   "s": "Krebs on Security",
+   "d": "2026-10-21T15:26:07Z",
+   "c": "outage",
+   "v": "crit"
   }
  ]
 }
