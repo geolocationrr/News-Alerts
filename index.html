@@ -162,7 +162,7 @@ footer { margin: 40px 0 0; padding: 20px 0 48px; border-top: 1px solid var(--lin
 <div class="wrap">
   <section class="hero">
     <h1>Stay ahead of <span>breaches</span> and AI-driven attacks.</h1>
-    <p>A live tracker of payment processor hacks, AI agent swarm attacks and major data breaches, collected from public security news and linked to the original reporting.</p>
+    <p>A live tracker of payment processor hacks, AI agent swarm attacks, major data breaches and service outages, collected from public security news and official status pages, and linked to the original reporting.</p>
     <div class="meta-line"><span id="clock">--:--:--</span><span id="tz"></span><span id="updated">Waiting for data</span></div>
   </section>
 
@@ -201,13 +201,13 @@ footer { margin: 40px 0 0; padding: 20px 0 48px; border-top: 1px solid var(--lin
   </div>
 
   <footer>
-    Headlines are collected automatically from public security news feeds and link to the original reporting. Featured items are hand-picked and paraphrased from the linked sources. Nothing here is independently verified. If you think your data was exposed, contact the company and your card issuer directly.
+    Headlines are collected automatically from public security news feeds and the official status pages of major services, and link to the original reporting. Featured items are hand-picked and paraphrased from the linked sources. Nothing here is independently verified. If you think your data was exposed, contact the company and your card issuer directly.
   </footer>
 </div>
 
 <script>
 (function () {
-  var CATS = { payments: "Payments", ai: "AI swarms", breach: "Breaches", cloud: "Cloud & identity" };
+  var CATS = { payments: "Payments", ai: "AI swarms", breach: "Breaches", cloud: "Cloud & identity", outage: "Outages" };
   var SEV = { crit: "Critical", elev: "Elevated", info: "Context" };
   var REFRESH_MS = 5 * 60 * 1000;
   var WIRE_PAGE = 25;
