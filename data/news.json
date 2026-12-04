@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-04T10:44:12Z",
+ "updated": "2026-12-04T19:34:29Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "November's Outages Are a Resilience Wake-up Call",
+   "u": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "s": "Dark Reading",
+   "d": "2026-12-04T16:25:19Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "u": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "s": "SecurityWeek",
+   "d": "2026-12-04T15:13:53Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "u": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-04T15:00:10Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
+   "u": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
+   "s": "Cyber Security News",
+   "d": "2026-12-04T14:24:17Z",
+   "c": "cloud",
+   "v": "elev"
+  },
+  {
+   "t": "OpenEMR healthcare software bugs exploited for credential theft",
+   "u": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "s": "BleepingComputer",
+   "d": "2026-12-04T13:05:24Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "u": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "s": "The Hacker News",
+   "d": "2026-12-04T12:02:04Z",
+   "c": "cloud",
+   "v": "elev"
+  },
+  {
+   "t": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "u": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "s": "SecurityWeek",
+   "d": "2026-12-04T11:50:11Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "u": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "s": "SecurityWeek",
+   "d": "2026-12-04T11:34:01Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Woolworths discloses data breach affecting up to 14 million Australians",
    "u": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
