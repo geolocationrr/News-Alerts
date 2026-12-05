@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T10:59:22Z",
+ "updated": "2026-12-05T19:11:14Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "GL.iNet admits using reverse shells on routers during breach response",
+   "u": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "s": "BleepingComputer",
+   "d": "2026-12-05T15:05:15Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
    "u": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
@@ -537,14 +545,6 @@
    "d": "2026-10-22T18:50:50Z",
    "c": "outage",
    "v": "elev"
-  },
-  {
-   "t": "Widespread PHP Flaw May Cause Many Site Outages Today",
-   "u": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-   "s": "Krebs on Security",
-   "d": "2026-10-21T15:26:07Z",
-   "c": "outage",
-   "v": "crit"
   }
  ]
 }
