@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T02:13:04Z",
+ "updated": "2026-12-05T10:59:22Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+   "u": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+   "s": "Cyber Security News",
+   "d": "2026-12-05T06:30:10Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "u": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "s": "The Hacker News",
+   "d": "2026-12-05T05:51:09Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "November's Outages Are a Resilience Wake-up Call",
    "u": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
