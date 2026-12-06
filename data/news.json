@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T01:05:23Z",
+ "updated": "2026-12-06T09:09:24Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+   "u": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+   "s": "Cyber Security News",
+   "d": "2026-12-06T02:34:06Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "Mixpanel discloses new security breach impacting customers",
    "u": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
