@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T19:11:14Z",
+ "updated": "2026-12-06T01:05:23Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Mixpanel discloses new security breach impacting customers",
+   "u": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-05T20:33:30Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "GL.iNet admits using reverse shells on routers during breach response",
    "u": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
