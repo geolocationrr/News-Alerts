@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T09:09:24Z",
+ "updated": "2026-12-06T18:03:55Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Monash IVF data breach exposes fertility, patient data",
+   "u": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "s": "BleepingComputer",
+   "d": "2026-12-06T15:13:25Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
+   "u": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+   "s": "Cyber Security News",
+   "d": "2026-12-06T12:56:50Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
    "u": "https://cybersecuritynews.com/woolworths-data-breach-2/",
