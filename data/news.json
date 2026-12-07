@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T00:29:00Z",
+ "updated": "2026-12-07T08:49:38Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Use AntiFox AI Tool to Breach Microsoft IIS Servers and Steal AWS Credentials",
+   "u": "https://cybersecuritynews.com/hackers-use-antifox-ai-tool/",
+   "s": "Cyber Security News",
+   "d": "2026-12-07T07:23:36Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Liberty Mutual investigates data breach after hackers email customers",
    "u": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
