@@ -1,7 +1,111 @@
 {
- "updated": "2026-12-07T08:49:38Z",
+ "updated": "2026-12-07T22:26:37Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-07T22:15:18Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub: Disruption with GitHub Actions",
+   "u": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+   "s": "GitHub",
+   "d": "2026-12-07T20:09:21Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "HashiCorp GitHub breach exposes keys used to publish software",
+   "u": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "s": "BleepingComputer",
+   "d": "2026-12-07T18:25:28Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "u": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "s": "The Hacker News",
+   "d": "2026-12-07T17:50:04Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "UN Refugee Agency says 660,000 impacted by data breach",
+   "u": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "s": "The Record",
+   "d": "2026-12-07T16:22:00Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "u": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "s": "The Hacker News",
+   "d": "2026-12-07T16:12:42Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "u": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "s": "The Hacker News",
+   "d": "2026-12-07T13:44:30Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "US Power Giant NRG Reveals Customer Data Theft",
+   "u": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "s": "SecurityWeek",
+   "d": "2026-12-07T12:49:10Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+   "u": "https://cybersecuritynews.com/interac-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-07T12:18:05Z",
+   "c": "payments",
+   "v": "crit"
+  },
+  {
+   "t": "Google Formbox Vulnerability Exposed Cloud Credentials and Enabled Remote Code Execution",
+   "u": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
+   "s": "Cyber Security News",
+   "d": "2026-12-07T12:06:54Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "NRG Energy discloses data breach exposing customer information",
+   "u": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "s": "BleepingComputer",
+   "d": "2026-12-07T11:18:27Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "u": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "s": "SecurityWeek",
+   "d": "2026-12-07T11:03:36Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "u": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-07T09:34:17Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Hackers Use AntiFox AI Tool to Breach Microsoft IIS Servers and Steal AWS Credentials",
    "u": "https://cybersecuritynews.com/hackers-use-antifox-ai-tool/",
