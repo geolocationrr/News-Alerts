@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T18:03:55Z",
+ "updated": "2026-12-07T00:29:00Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Liberty Mutual investigates data breach after hackers email customers",
+   "u": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-06T21:01:30Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Monash IVF data breach exposes fertility, patient data",
    "u": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
@@ -567,14 +575,6 @@
    "u": "https://discordstatus.com/incidents/fyf18nfvtqm7",
    "s": "Discord",
    "d": "2026-10-30T16:18:51Z",
-   "c": "outage",
-   "v": "elev"
-  },
-  {
-   "t": "Slack: Incident: Slack Real-Time Connection Disruption",
-   "u": "https://slack-status.com/2026-10/58a30c7fc8aa3e80",
-   "s": "Slack",
-   "d": "2026-10-22T18:50:50Z",
    "c": "outage",
    "v": "elev"
   }
