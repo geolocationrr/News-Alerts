@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T22:26:37Z",
+ "updated": "2026-12-08T07:49:37Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Use AI Agents to Breach Apereo CAS Servers and Steal Login Credentials",
+   "u": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
+   "s": "Cyber Security News",
+   "d": "2026-12-08T06:33:06Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-07T22:32:02Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
    "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
