@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-08T07:49:37Z",
+ "updated": "2026-12-08T19:58:40Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+   "u": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+   "s": "Dark Reading",
+   "d": "2026-12-08T18:37:33Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability",
+   "u": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
+   "s": "Cyber Security News",
+   "d": "2026-12-08T17:31:32Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
+   "u": "https://cybersecuritynews.com/sap-released-security-updates/",
+   "s": "Cyber Security News",
+   "d": "2026-12-08T14:19:01Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
+   "u": "https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/",
+   "s": "Cyber Security News",
+   "d": "2026-12-08T13:58:28Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "DoorDash customers’ and drivers’ details stolen in AI-assisted attack",
+   "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
+   "s": "Malwarebytes",
+   "d": "2026-12-08T11:30:11Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Australia Post discloses data breach affecting 5 million customers",
+   "u": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-08T09:57:06Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Woolworths shuts down website, online shopping after new breach",
+   "u": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-08T08:38:40Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Hackers Use AI Agents to Breach Apereo CAS Servers and Steal Login Credentials",
    "u": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
