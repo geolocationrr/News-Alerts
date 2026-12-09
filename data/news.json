@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-09T04:38:11Z",
- "feeds_ok": 17,
+ "updated": "2026-12-09T18:40:14Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "u": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "s": "The Record",
+   "d": "2026-12-09T17:30:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-09T17:25:06Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Incident: Audit log events delayed in the Audit Logs UI and API",
+   "u": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+   "s": "Slack",
+   "d": "2026-12-09T16:37:05Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "u": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "s": "BleepingComputer",
+   "d": "2026-12-09T15:01:11Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "HasanBroker’s Hidden Identity Allegedly Exposed as Researchers Trace Telegram and Social Media Accounts",
+   "u": "https://cybersecuritynews.com/hasanbrokers-hidden-identity/",
+   "s": "Cyber Security News",
+   "d": "2026-12-09T14:28:31Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Australia Post Data Breach Impacts 5.3 Million People",
+   "u": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-09T13:59:31Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Japanese opposition party discloses data breach affecting hundreds of members",
+   "u": "https://therecord.media/japan-cyberattack-political-party",
+   "s": "The Record",
+   "d": "2026-12-09T13:45:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Use AI-Assisted SCMBANKER Malware to Hijack Banking Sessions and Redirect Payments",
+   "u": "https://cybersecuritynews.com/scmbanker-malware/",
+   "s": "Cyber Security News",
+   "d": "2026-12-09T13:06:04Z",
+   "c": "ai",
+   "v": "elev"
+  },
   {
    "t": "Zoom: Scheduled Update to Slow and Prompted versions for Clients: December 08, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/52m95sl6nbhv",
@@ -17,14 +81,6 @@
    "d": "2026-12-08T22:26:09Z",
    "c": "ai",
    "v": "elev"
-  },
-  {
-   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
-   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-   "s": "Slack",
-   "d": "2026-12-08T22:21:22Z",
-   "c": "outage",
-   "v": "info"
   },
   {
    "t": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
@@ -75,7 +131,7 @@
    "v": "info"
   },
   {
-   "t": "DoorDash customers’ and drivers’ details stolen in AI-assisted attack",
+   "t": "DoorDash customer and driver details stolen in AI-assisted attack",
    "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
    "s": "Malwarebytes",
    "d": "2026-12-08T11:30:11Z",
