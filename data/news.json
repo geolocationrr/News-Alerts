@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-08T19:58:40Z",
- "feeds_ok": 18,
+ "updated": "2026-12-09T04:38:11Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "Zoom: Scheduled Update to Slow and Prompted versions for Clients: December 08, 2026 (No Operational Impact)",
+   "u": "https://www.zoomstatus.com/incidents/52m95sl6nbhv",
+   "s": "Zoom",
+   "d": "2026-12-09T02:00:08Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "u": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-08T22:26:09Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-08T22:21:22Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "u": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "s": "Dark Reading",
+   "d": "2026-12-08T21:19:05Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "u": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "s": "BleepingComputer",
+   "d": "2026-12-08T20:55:48Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
    "u": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
