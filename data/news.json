@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-09T18:40:14Z",
+ "updated": "2026-12-10T08:02:33Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
+   "u": "https://cybersecuritynews.com/msi-security-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-10T03:46:37Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "u": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "s": "BleepingComputer",
+   "d": "2026-12-09T23:05:10Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "u": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-09T20:57:15Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "u": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "s": "BleepingComputer",
+   "d": "2026-12-09T20:11:08Z",
+   "c": "ai",
+   "v": "elev"
+  },
   {
    "t": "International Bank of Commerce says hackers stole customer data before extortion threat",
    "u": "https://therecord.media/texas-bank-cyberattack-ransomware",
