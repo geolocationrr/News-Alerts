@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-11T01:47:44Z",
- "feeds_ok": 17,
+ "updated": "2026-12-11T17:32:44Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
+   "u": "https://cybersecuritynews.com/github-data-breach-customer/",
+   "s": "Cyber Security News",
+   "d": "2026-12-11T15:58:42Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-11T15:29:35Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Hackers reportedly breached two Pentagon networks",
+   "u": "https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+   "s": "Malwarebytes",
+   "d": "2026-12-11T14:30:18Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "u": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "s": "SecurityWeek",
+   "d": "2026-12-11T13:32:50Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "u": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "s": "The Hacker News",
+   "d": "2026-12-11T12:40:00Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "u": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "s": "The Hacker News",
+   "d": "2026-12-11T12:00:03Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Avant Data Breach Impacts Close to 11 Million People",
+   "u": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-11T11:54:55Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "u": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "s": "BleepingComputer",
+   "d": "2026-12-11T10:58:58Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "u": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "s": "SecurityWeek",
+   "d": "2026-12-11T08:15:39Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "s": "BleepingComputer",
+   "d": "2026-12-11T07:04:46Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
    "u": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
@@ -96,14 +176,6 @@
    "s": "The Record",
    "d": "2026-12-09T17:30:00Z",
    "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
-   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-   "s": "Slack",
-   "d": "2026-12-09T17:25:06Z",
-   "c": "outage",
    "v": "info"
   },
   {
