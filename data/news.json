@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-10T08:02:33Z",
- "feeds_ok": 18,
+ "updated": "2026-12-11T01:47:44Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "u": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "s": "BleepingComputer",
+   "d": "2026-12-10T19:39:59Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "GitHub: Incident with Copilot",
+   "u": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+   "s": "GitHub",
+   "d": "2026-12-10T19:00:35Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "GitHub: Disruption with some GitHub services",
+   "u": "https://www.githubstatus.com/incidents/07jlls0lbzmr",
+   "s": "GitHub",
+   "d": "2026-12-10T17:32:26Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+   "u": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
+   "s": "CyberScoop",
+   "d": "2026-12-10T16:04:53Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub: Incident with Multiple GitHub Services",
+   "u": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+   "s": "GitHub",
+   "d": "2026-12-10T16:00:00Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "u": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "s": "The Record",
+   "d": "2026-12-10T14:21:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "u": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "s": "BleepingComputer",
+   "d": "2026-12-10T12:15:11Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "MSI Investigating Possible Security Breach Following Suspected Unauthorized Access",
    "u": "https://cybersecuritynews.com/msi-security-breach/",
@@ -497,14 +553,6 @@
    "d": "2026-12-03T12:04:00Z",
    "c": "cloud",
    "v": "info"
-  },
-  {
-   "t": "GitHub: Disruption with some GitHub services",
-   "u": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
-   "s": "GitHub",
-   "d": "2026-12-03T11:57:58Z",
-   "c": "outage",
-   "v": "elev"
   },
   {
    "t": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
