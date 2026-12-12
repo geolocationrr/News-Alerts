@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11T17:32:44Z",
+ "updated": "2026-12-12T09:06:30Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
+   "u": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-12T04:32:40Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+   "u": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-12T03:42:18Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "u": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-11T20:16:48Z",
+   "c": "payments",
+   "v": "crit"
+  },
+  {
+   "t": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "u": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "s": "BleepingComputer",
+   "d": "2026-12-11T19:28:28Z",
+   "c": "outage",
+   "v": "crit"
+  },
   {
    "t": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
    "u": "https://cybersecuritynews.com/github-data-breach-customer/",
