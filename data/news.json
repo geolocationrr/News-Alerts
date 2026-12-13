@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-12T09:06:30Z",
- "feeds_ok": 18,
+ "updated": "2026-12-13T01:24:30Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "EVE Online data breach exposes players' real-world identities",
+   "u": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "s": "BleepingComputer",
+   "d": "2026-12-12T17:50:56Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "u": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "s": "The Hacker News",
+   "d": "2026-12-12T10:53:27Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
    "u": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
