@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-13T14:44:45Z",
- "feeds_ok": 17,
+ "updated": "2026-12-14T05:25:21Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Meta Outage: Instagram, Facebook, and WhatsApp Experience Widespread Outages",
+   "u": "https://cybersecuritynews.com/meta-outage/",
+   "s": "Cyber Security News",
+   "d": "2026-12-14T05:08:51Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "Microsoft Azure Services Outage Disrupts Virtual Machines and Databases Across Multiple Regions",
+   "u": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+   "s": "Cyber Security News",
+   "d": "2026-12-14T02:48:43Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "GitHub: Incident with Webhooks",
+   "u": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+   "s": "GitHub",
+   "d": "2026-12-13T21:00:32Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
+   "u": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
+   "s": "Cyber Security News",
+   "d": "2026-12-13T05:41:30Z",
+   "c": "outage",
+   "v": "crit"
+  },
   {
    "t": "EVE Online data breach exposes players' real-world identities",
    "u": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
