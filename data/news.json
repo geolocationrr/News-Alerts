@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-14T05:25:21Z",
- "feeds_ok": 18,
+ "updated": "2026-12-14T23:07:00Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "Gift card outages leave some families unable to pay for groceries",
+   "u": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+   "s": "Malwarebytes",
+   "d": "2026-12-14T14:55:24Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "MedCom Solutions Data Breach Affects 500,000 People",
+   "u": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-14T12:19:01Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "u": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "s": "SecurityWeek",
+   "d": "2026-12-14T12:06:52Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "u": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "s": "SecurityWeek",
+   "d": "2026-12-14T11:03:06Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Deloitte discloses data breach affecting employee payroll info",
+   "u": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "s": "BleepingComputer",
+   "d": "2026-12-14T10:40:07Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "u": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "s": "The Hacker News",
+   "d": "2026-12-14T10:03:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Five European Airlines Disclose Customer Data Breaches",
+   "u": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "s": "SecurityWeek",
+   "d": "2026-12-14T09:02:47Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Meta Outage: Instagram, Facebook, and WhatsApp Experience Widespread Outages",
    "u": "https://cybersecuritynews.com/meta-outage/",
@@ -1079,14 +1135,6 @@
    "u": "https://discordstatus.com/incidents/bg4s23tyzw6l",
    "s": "Discord",
    "d": "2026-10-31T21:43:44Z",
-   "c": "outage",
-   "v": "elev"
-  },
-  {
-   "t": "Discord: Issues establishing voice calls",
-   "u": "https://discordstatus.com/incidents/fyf18nfvtqm7",
-   "s": "Discord",
-   "d": "2026-10-30T16:18:51Z",
    "c": "outage",
    "v": "elev"
   }
