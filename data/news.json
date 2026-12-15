@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-14T23:07:00Z",
- "feeds_ok": 17,
+ "updated": "2026-12-15T16:54:41Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Trend Micro discloses data breach after NemesIIS attacks",
+   "u": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-15T16:00:30Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
+   "u": "https://cybersecuritynews.com/trend-micro-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-15T15:38:40Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability",
+   "u": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
+   "s": "Cyber Security News",
+   "d": "2026-12-15T14:57:56Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
+   "u": "https://cybersecuritynews.com/metlife-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-15T13:27:56Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "u": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "s": "SecurityWeek",
+   "d": "2026-12-15T12:54:33Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "u": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "s": "The Hacker News",
+   "d": "2026-12-15T12:35:00Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "EVE Online breach exposes players’ real names",
+   "u": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+   "s": "Malwarebytes",
+   "d": "2026-12-15T10:32:54Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Barnes & Noble discloses data breach exposing customer info",
+   "u": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "s": "BleepingComputer",
+   "d": "2026-12-15T07:29:12Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-14T23:31:37Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "s": "Dark Reading",
+   "d": "2026-12-14T22:32:08Z",
+   "c": "ai",
+   "v": "elev"
+  },
   {
    "t": "Gift card outages leave some families unable to pay for groceries",
    "u": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
@@ -144,14 +224,6 @@
    "s": "Cyber Security News",
    "d": "2026-12-11T15:58:42Z",
    "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
-   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-   "s": "Slack",
-   "d": "2026-12-11T15:29:35Z",
-   "c": "outage",
    "v": "info"
   },
   {
