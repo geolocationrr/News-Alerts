@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-16T07:51:06Z",
- "feeds_ok": 17,
+ "updated": "2026-12-16T18:37:06Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "u": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "s": "The Hacker News",
+   "d": "2026-12-16T16:56:17Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+   "u": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+   "s": "CyberScoop",
+   "d": "2026-12-16T16:47:08Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
+   "u": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
+   "s": "Cyber Security News",
+   "d": "2026-12-16T13:17:47Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "u": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "s": "The Hacker News",
+   "d": "2026-12-16T12:54:08Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "u": "https://therecord.media/trend-micro-nemesiis-breach",
+   "s": "The Record",
+   "d": "2026-12-16T10:32:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "u": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-16T09:34:00Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "u": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "s": "SecurityWeek",
+   "d": "2026-12-16T08:18:44Z",
+   "c": "ai",
+   "v": "elev"
+  },
   {
    "t": "Insurance giant MetLife discloses breach of groups benefits portals",
    "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
