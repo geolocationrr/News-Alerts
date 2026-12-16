@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-15T16:54:41Z",
- "feeds_ok": 18,
+ "updated": "2026-12-16T07:51:06Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "s": "BleepingComputer",
+   "d": "2026-12-16T07:19:18Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-15T22:47:05Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "u": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "s": "Dark Reading",
+   "d": "2026-12-15T22:06:45Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "s": "BleepingComputer",
+   "d": "2026-12-15T20:53:52Z",
+   "c": "payments",
+   "v": "crit"
+  },
+  {
+   "t": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "u": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "s": "BleepingComputer",
+   "d": "2026-12-15T20:00:03Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "u": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+   "s": "The Record",
+   "d": "2026-12-15T18:26:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "u": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "s": "The Hacker News",
+   "d": "2026-12-15T16:22:43Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Trend Micro discloses data breach after NemesIIS attacks",
    "u": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
@@ -64,14 +120,6 @@
    "s": "BleepingComputer",
    "d": "2026-12-15T07:29:12Z",
    "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
-   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-   "s": "Slack",
-   "d": "2026-12-14T23:31:37Z",
-   "c": "outage",
    "v": "info"
   },
   {
@@ -1199,14 +1247,6 @@
    "u": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
    "s": "Google Cloud",
    "d": "2026-11-05T06:17:42Z",
-   "c": "outage",
-   "v": "elev"
-  },
-  {
-   "t": "Discord: Issues establishing voice call",
-   "u": "https://discordstatus.com/incidents/bg4s23tyzw6l",
-   "s": "Discord",
-   "d": "2026-10-31T21:43:44Z",
    "c": "outage",
    "v": "elev"
   }
