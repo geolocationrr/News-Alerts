@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16T18:37:06Z",
+ "updated": "2026-12-17T00:43:03Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "u": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-16T22:32:21Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub: Disruption with some GitHub services due to Docker outage",
+   "u": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+   "s": "GitHub",
+   "d": "2026-12-16T21:48:33Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "Hostelworld data breach exposes guest bookings, contact details",
+   "u": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "s": "BleepingComputer",
+   "d": "2026-12-16T21:37:40Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Resy dining reservation service taken offline after security incident",
+   "u": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "s": "BleepingComputer",
+   "d": "2026-12-16T20:46:03Z",
+   "c": "outage",
+   "v": "crit"
+  },
   {
    "t": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
    "u": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
