@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-17T18:50:51Z",
- "feeds_ok": 17,
+ "updated": "2026-12-17T22:38:47Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Booking.com warns of third-party breach exposing ID verification data",
+   "u": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "s": "BleepingComputer",
+   "d": "2026-12-17T20:19:23Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Redis suffers security breach exposing customer database backups",
+   "u": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "s": "BleepingComputer",
+   "d": "2026-12-17T19:24:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-17T19:20:45Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "u": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "s": "The Hacker News",
+   "d": "2026-12-17T18:55:47Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+   "u": "https://cybersecuritynews.com/16-coding-extensions/",
+   "s": "Cyber Security News",
+   "d": "2026-12-17T16:35:16Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "GitHub: Incident with GitHub Services",
    "u": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
@@ -25,6 +65,14 @@
    "d": "2026-12-17T14:41:17Z",
    "c": "breach",
    "v": "info"
+  },
+  {
+   "t": "Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details",
+   "u": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-17T14:01:04Z",
+   "c": "payments",
+   "v": "elev"
   },
   {
    "t": "AI Hacking Tools Found Exposed Online, Leaking Secret Keys and Attack Logs",
@@ -104,14 +152,6 @@
    "s": "Cyber Security News",
    "d": "2026-12-17T03:04:29Z",
    "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
-   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-   "s": "Slack",
-   "d": "2026-12-17T02:18:21Z",
-   "c": "outage",
    "v": "info"
   },
   {
