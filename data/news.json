@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-17T00:43:03Z",
+ "updated": "2026-12-17T06:50:53Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
+   "u": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
+   "s": "Cyber Security News",
+   "d": "2026-12-17T03:04:29Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
+   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+   "s": "Slack",
+   "d": "2026-12-17T02:18:21Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "u": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -96,14 +112,6 @@
    "s": "BleepingComputer",
    "d": "2026-12-16T07:19:18Z",
    "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Slack: Notice: Hybrid Post-Quantum Encryption Updates",
-   "u": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-   "s": "Slack",
-   "d": "2026-12-15T22:47:05Z",
-   "c": "outage",
    "v": "info"
   },
   {
