@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17T13:57:09Z",
- "feeds_ok": 18,
+ "updated": "2026-12-17T18:50:51Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "GitHub: Incident with GitHub Services",
+   "u": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
+   "s": "GitHub",
+   "d": "2026-12-17T16:00:00Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "u": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "s": "The Hacker News",
+   "d": "2026-12-17T14:49:19Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Redis Development Systems Hacked, Customer Data Exposed",
+   "u": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "s": "SecurityWeek",
+   "d": "2026-12-17T14:41:17Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "AI Hacking Tools Found Exposed Online, Leaking Secret Keys and Attack Logs",
    "u": "https://cybersecuritynews.com/ai-hacking-tools/",
