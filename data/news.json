@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T19:27:35Z",
- "feeds_ok": 17,
+ "updated": "2026-12-18T22:59:08Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "s": "BleepingComputer",
+   "d": "2026-12-18T22:41:27Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "GitHub: Incident with GitHub services",
+   "u": "https://www.githubstatus.com/incidents/clgx3d626whl",
+   "s": "GitHub",
+   "d": "2026-12-18T20:30:00Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "A not-so-secret key exposed every Govee smart device on the planet",
    "u": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
@@ -24,6 +40,14 @@
    "s": "Malwarebytes",
    "d": "2026-12-18T15:02:26Z",
    "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+   "u": "https://cybersecuritynews.com/ai-gateways/",
+   "s": "Cyber Security News",
+   "d": "2026-12-18T14:57:25Z",
+   "c": "cloud",
    "v": "info"
   },
   {
@@ -168,14 +192,6 @@
    "s": "Cyber Security News",
    "d": "2026-12-17T16:35:16Z",
    "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "GitHub: Incident with GitHub Services",
-   "u": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
-   "s": "GitHub",
-   "d": "2026-12-17T16:00:00Z",
-   "c": "outage",
    "v": "info"
   },
   {
