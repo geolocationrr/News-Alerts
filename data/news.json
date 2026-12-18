@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T01:55:15Z",
+ "updated": "2026-12-18T07:41:46Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+   "u": "https://cybersecuritynews.com/1password-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-18T04:40:41Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
