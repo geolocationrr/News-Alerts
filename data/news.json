@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-18T14:38:44Z",
- "feeds_ok": 18,
+ "updated": "2026-12-18T19:27:35Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "A not-so-secret key exposed every Govee smart device on the planet",
+   "u": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+   "s": "Malwarebytes",
+   "d": "2026-12-18T17:10:47Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "u": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "s": "The Record",
+   "d": "2026-12-18T15:21:00Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Booking.com data breach puts customers’ passports and IDs at risk",
+   "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+   "s": "Malwarebytes",
+   "d": "2026-12-18T15:02:26Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "u": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "s": "SecurityWeek",
+   "d": "2026-12-18T14:36:17Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Fake Job Interview Led to 1Password Data Breach",
    "u": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
