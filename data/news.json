@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-18T07:41:46Z",
+ "updated": "2026-12-18T14:38:44Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Fake Job Interview Led to 1Password Data Breach",
+   "u": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "s": "SecurityWeek",
+   "d": "2026-12-18T14:31:09Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
+   "u": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-18T14:01:53Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Microsoft Security Scan Triggered Major Azure Outage",
+   "u": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "s": "SecurityWeek",
+   "d": "2026-12-18T12:53:57Z",
+   "c": "outage",
+   "v": "crit"
+  },
+  {
+   "t": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "u": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "s": "SecurityWeek",
+   "d": "2026-12-18T11:41:57Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "u": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "s": "The Record",
+   "d": "2026-12-18T11:26:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "u": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "s": "BleepingComputer",
+   "d": "2026-12-18T10:20:40Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+   "u": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
+   "s": "Cyber Security News",
+   "d": "2026-12-18T09:36:40Z",
+   "c": "cloud",
+   "v": "elev"
+  },
+  {
+   "t": "North Korean Hackers Use Fake Job Interviews to Steal Crypto Companies’ Credentials and Funds",
+   "u": "https://cybersecuritynews.com/fake-job-interviews-2/",
+   "s": "Cyber Security News",
+   "d": "2026-12-18T09:17:54Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Abbott Cancer Diagnostics Breach Reportedly Affects 14.5 Million People",
+   "u": "https://cybersecuritynews.com/abbott-cancer-diagnostics-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-18T09:12:18Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "1Password links November security breach to fake job interview",
+   "u": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "s": "BleepingComputer",
+   "d": "2026-12-18T08:13:51Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
    "u": "https://cybersecuritynews.com/1password-breach/",
