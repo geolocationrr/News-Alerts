@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T22:38:47Z",
+ "updated": "2026-12-18T01:55:15Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "s": "Dark Reading",
+   "d": "2026-12-17T22:35:32Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Booking.com warns of third-party breach exposing ID verification data",
    "u": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
