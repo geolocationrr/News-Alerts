@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T13:47:35Z",
- "feeds_ok": 17,
+ "updated": "2026-12-19T18:01:33Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "u": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "s": "BleepingComputer",
+   "d": "2026-12-19T15:17:34Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "Zoom: Network Maintenance in SJC Datacenter: December 18, 2026",
    "u": "https://www.zoomstatus.com/incidents/3kv5xj75h7jw",
