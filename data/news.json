@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-19T01:57:25Z",
+ "updated": "2026-12-19T07:32:14Z",
  "feeds_ok": 18,
  "items": [
   {
    "t": "Zoom: Network Maintenance in SJC Datacenter: December 18, 2026",
    "u": "https://www.zoomstatus.com/incidents/3kv5xj75h7jw",
    "s": "Zoom",
-   "d": "2026-12-19T06:00:00Z",
+   "d": "2026-12-19T06:00:12Z",
    "c": "outage",
    "v": "info"
+  },
+  {
+   "t": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+   "u": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
+   "s": "Cyber Security News",
+   "d": "2026-12-19T02:49:03Z",
+   "c": "outage",
+   "v": "crit"
   },
   {
    "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
