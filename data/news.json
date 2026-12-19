@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-19T18:01:33Z",
+ "updated": "2026-12-19T21:33:59Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Zoom Phone Update: December 20, 2026 (No Operational Impact)",
+   "u": "https://www.zoomstatus.com/incidents/kfx6rqqv5njm",
+   "s": "Zoom",
+   "d": "2026-12-20T01:00:00Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "u": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
