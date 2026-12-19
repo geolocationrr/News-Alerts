@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T22:59:08Z",
+ "updated": "2026-12-19T01:57:25Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Zoom: Network Maintenance in SJC Datacenter: December 18, 2026",
+   "u": "https://www.zoomstatus.com/incidents/3kv5xj75h7jw",
+   "s": "Zoom",
+   "d": "2026-12-19T06:00:00Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
