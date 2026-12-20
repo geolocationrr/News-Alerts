@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T16:16:16Z",
- "feeds_ok": 18,
+ "updated": "2026-12-20T20:13:35Z",
+ "feeds_ok": 17,
  "items": [
   {
    "t": "Zoom Phone Update - Japan SIP Zones: December 20, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/zg3966b56ky8",
    "s": "Zoom",
-   "d": "2026-12-20T16:00:07Z",
+   "d": "2026-12-20T18:00:07Z",
    "c": "outage",
    "v": "info"
   },
