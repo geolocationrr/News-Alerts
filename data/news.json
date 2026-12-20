@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T20:13:35Z",
- "feeds_ok": 17,
+ "updated": "2026-12-20T23:45:07Z",
+ "feeds_ok": 18,
  "items": [
   {
    "t": "Zoom Phone Update - Japan SIP Zones: December 20, 2026 (No Operational Impact)",
@@ -8,6 +8,14 @@
    "s": "Zoom",
    "d": "2026-12-20T18:00:07Z",
    "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+   "u": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+   "s": "Cyber Security News",
+   "d": "2026-12-20T16:42:57Z",
+   "c": "cloud",
    "v": "info"
   },
   {
