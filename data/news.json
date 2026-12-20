@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-20T00:23:25Z",
- "feeds_ok": 17,
+ "updated": "2026-12-20T05:28:16Z",
+ "feeds_ok": 18,
  "items": [
   {
    "t": "Zoom Phone Update: December 20, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/kfx6rqqv5njm",
    "s": "Zoom",
-   "d": "2026-12-20T01:00:00Z",
+   "d": "2026-12-20T01:00:09Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Zoom: Decommission of Audio Conferencing Nigeria Premium Toll Number: December 18, 2026 (No Operational Impact)",
+   "u": "https://www.zoomstatus.com/incidents/36wccjqm3n7w",
+   "s": "Zoom",
+   "d": "2026-12-20T01:00:07Z",
    "c": "outage",
    "v": "info"
   },
