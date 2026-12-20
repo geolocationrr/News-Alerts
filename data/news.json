@@ -1,13 +1,29 @@
 {
- "updated": "2026-12-20T05:28:16Z",
+ "updated": "2026-12-20T11:02:25Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Zoom Phone Update - Japan SIP Zones: December 20, 2026 (No Operational Impact)",
+   "u": "https://www.zoomstatus.com/incidents/zg3966b56ky8",
+   "s": "Zoom",
+   "d": "2026-12-20T16:00:00Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "Zoom Phone Update: December 20, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/kfx6rqqv5njm",
    "s": "Zoom",
-   "d": "2026-12-20T01:00:09Z",
+   "d": "2026-12-20T10:00:08Z",
    "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
+   "u": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+   "s": "Cyber Security News",
+   "d": "2026-12-20T06:07:55Z",
+   "c": "cloud",
    "v": "info"
   },
   {
@@ -1655,14 +1671,6 @@
    "u": "https://discordstatus.com/incidents/nrwykczfny3n",
    "s": "Discord",
    "d": "2026-11-09T17:05:03Z",
-   "c": "outage",
-   "v": "elev"
-  },
-  {
-   "t": "Google Cloud: RESOLVED: Multiple services were experiencing issues in the europe-west2 region.",
-   "u": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
-   "s": "Google Cloud",
-   "d": "2026-11-05T06:17:42Z",
    "c": "outage",
    "v": "elev"
   }
