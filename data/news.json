@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-21T11:28:31Z",
+ "updated": "2026-12-21T20:23:41Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "The AI-powered attack wave is real, but it’s built on old mistakes",
+   "u": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+   "s": "CyberScoop",
+   "d": "2026-12-21T19:59:49Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "u": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "s": "BleepingComputer",
+   "d": "2026-12-21T19:02:59Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "u": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "s": "The Hacker News",
+   "d": "2026-12-21T18:53:31Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "IKEA Data Breach Exposes Customers’ Names and Emails in Hack of Review Partner",
+   "u": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-21T16:41:48Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Zoom: Service degradation caused call drops for Zoom Contact Center and Zoom Phone in the Europe region",
+   "u": "https://www.zoomstatus.com/incidents/ynlgp6grmqp1",
+   "s": "Zoom",
+   "d": "2026-12-21T15:58:18Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "u": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "s": "BleepingComputer",
+   "d": "2026-12-21T15:26:55Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "u": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-21T13:45:35Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "u": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "s": "The Record",
+   "d": "2026-12-21T13:15:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Nestlé data breach exposed information of 1 million accounts",
+   "u": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "s": "BleepingComputer",
+   "d": "2026-12-21T12:56:24Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+   "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+   "s": "Malwarebytes",
+   "d": "2026-12-21T11:59:00Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "European railway operator Eurostar discloses data breach",
+   "u": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-21T11:38:02Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "British Tax Agency Data Breach Impacts 8.5 Million",
    "u": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
