@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T23:45:07Z",
+ "updated": "2026-12-21T03:43:27Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Eurostar Hacked: Customer’s Personal Data Exposed in Cyber Attack",
+   "u": "https://cybersecuritynews.com/eurostar-hacked/",
+   "s": "Cyber Security News",
+   "d": "2026-12-21T02:46:45Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Zoom Phone Update - Japan SIP Zones: December 20, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/zg3966b56ky8",
