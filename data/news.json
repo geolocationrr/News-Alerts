@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-21T03:43:27Z",
+ "updated": "2026-12-21T11:28:31Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "u": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "s": "SecurityWeek",
+   "d": "2026-12-21T10:40:10Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
+   "u": "https://cybersecuritynews.com/password-stealing-malware-fake/",
+   "s": "Cyber Security News",
+   "d": "2026-12-21T10:30:05Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "u": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-21T09:50:31Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Konami Data Breach May Affect 2.2 Million Records",
+   "u": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "s": "SecurityWeek",
+   "d": "2026-12-21T08:26:35Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
+   "u": "https://www.zoomstatus.com/incidents/dxyqts5v1lxz",
+   "s": "Zoom",
+   "d": "2026-12-21T07:00:07Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Zoom: Service Degradation Affecting Zoom Canvas in US Region",
+   "u": "https://www.zoomstatus.com/incidents/2tv1xzmbqn1k",
+   "s": "Zoom",
+   "d": "2026-12-21T05:25:52Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "Eurostar Hacked: Customer’s Personal Data Exposed in Cyber Attack",
    "u": "https://cybersecuritynews.com/eurostar-hacked/",
