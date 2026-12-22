@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22T02:16:56Z",
+ "updated": "2026-12-22T09:20:17Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+   "u": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+   "s": "Cyber Security News",
+   "d": "2026-12-22T02:34:56Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "u": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "s": "The Hacker News",
+   "d": "2026-12-22T02:28:11Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "s": "The Hacker News",
+   "d": "2026-12-22T02:26:28Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Yazio data breach exposes personal data of 26.5 million users",
    "u": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
