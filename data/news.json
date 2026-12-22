@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T17:03:03Z",
- "feeds_ok": 18,
+ "updated": "2026-12-22T22:16:51Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "s": "BleepingComputer",
+   "d": "2026-12-22T21:25:12Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "u": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "s": "The Record",
+   "d": "2026-12-22T18:51:00Z",
+   "c": "payments",
+   "v": "crit"
+  },
   {
    "t": "Zoom: Service Degradation Affecting ZoomMate in US Region",
    "u": "https://www.zoomstatus.com/incidents/l8lk2p2v9sgr",
