@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-22T09:20:17Z",
+ "updated": "2026-12-22T17:03:03Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Zoom: Service Degradation Affecting ZoomMate in US Region",
+   "u": "https://www.zoomstatus.com/incidents/l8lk2p2v9sgr",
+   "s": "Zoom",
+   "d": "2026-12-22T16:56:11Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
+   "u": "https://cybersecuritynews.com/att-59-million-settlement/",
+   "s": "Cyber Security News",
+   "d": "2026-12-22T16:44:27Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "GitHub: Missing Code Scanning/Quality runs on some PRs",
+   "u": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+   "s": "GitHub",
+   "d": "2026-12-22T16:43:37Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+   "u": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+   "s": "CyberScoop",
+   "d": "2026-12-22T15:46:05Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "s": "The Hacker News",
+   "d": "2026-12-22T14:53:38Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Coinbase customers’ stolen ID details could fuel identity fraud",
+   "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+   "s": "Malwarebytes",
+   "d": "2026-12-22T13:57:23Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Yazio breach exposes deeply personal data of millions of users",
+   "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+   "s": "Malwarebytes",
+   "d": "2026-12-22T13:24:18Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "u": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "s": "SecurityWeek",
+   "d": "2026-12-22T12:26:58Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "AI agents used in hacking campaign targeting US, European defense industries",
+   "u": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "s": "The Record",
+   "d": "2026-12-22T12:19:00Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
+   "u": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
+   "s": "Cyber Security News",
+   "d": "2026-12-22T11:59:07Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
+   "u": "https://cybersecuritynews.com/defense-suppliers/",
+   "s": "Cyber Security News",
+   "d": "2026-12-22T11:35:42Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials",
+   "u": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
+   "s": "Cyber Security News",
+   "d": "2026-12-22T11:11:33Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
    "u": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
