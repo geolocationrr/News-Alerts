@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-23T16:50:04Z",
+ "updated": "2026-12-23T21:47:39Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "u": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "s": "BleepingComputer",
+   "d": "2026-12-23T20:56:29Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "W3C resets all account passwords after hackers breach its systems",
+   "u": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "s": "BleepingComputer",
+   "d": "2026-12-23T18:33:14Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "s": "BleepingComputer",
+   "d": "2026-12-23T17:40:49Z",
+   "c": "payments",
+   "v": "elev"
+  },
   {
    "t": "Fidelity becomes latest UK investment platform to report data breach",
    "u": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
