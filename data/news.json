@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T22:16:51Z",
- "feeds_ok": 17,
+ "updated": "2026-12-23T02:41:53Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data",
+   "u": "https://cybersecuritynews.com/w3c-html-validator-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-23T02:25:23Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "s": "BleepingComputer",
+   "d": "2026-12-22T22:32:06Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
    "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
