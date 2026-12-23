@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-23T02:41:53Z",
+ "updated": "2026-12-23T09:29:28Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
+   "u": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+   "s": "Cyber Security News",
+   "d": "2026-12-23T09:25:08Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "u": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "s": "SecurityWeek",
+   "d": "2026-12-23T09:15:10Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
+   "u": "https://cybersecuritynews.com/artex-credential-theft/",
+   "s": "Cyber Security News",
+   "d": "2026-12-23T08:49:57Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Cloudflare Warns AI-Powered Attacks Are Targeting Staging, Development and Test Sites",
+   "u": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
+   "s": "Cyber Security News",
+   "d": "2026-12-23T08:23:36Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "s": "The Hacker News",
+   "d": "2026-12-23T08:06:55Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Use Stolen Ivanti Credentials to Read Microsoft 365 Emails and Access Azure Keys",
+   "u": "https://cybersecuritynews.com/hackers-use-stolen-ivanti-credentials/",
+   "s": "Cyber Security News",
+   "d": "2026-12-23T07:37:16Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data",
    "u": "https://cybersecuritynews.com/w3c-html-validator-breach/",
