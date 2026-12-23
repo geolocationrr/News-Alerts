@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-23T09:29:28Z",
+ "updated": "2026-12-23T16:50:04Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Fidelity becomes latest UK investment platform to report data breach",
+   "u": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "s": "The Record",
+   "d": "2026-12-23T16:30:00Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "u": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-23T15:00:10Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Game marketplace itch.io discloses data breach affecting early users",
+   "u": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "s": "BleepingComputer",
+   "d": "2026-12-23T13:54:39Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "s": "SecurityWeek",
+   "d": "2026-12-23T13:49:52Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+   "u": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-23T12:16:21Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "u": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "s": "The Hacker News",
+   "d": "2026-12-23T12:09:21Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "u": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "s": "SecurityWeek",
+   "d": "2026-12-23T11:49:58Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Financial services giant Voya discloses data breach affecting advisors",
+   "u": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "s": "BleepingComputer",
+   "d": "2026-12-23T10:40:05Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "u": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "s": "The Hacker News",
+   "d": "2026-12-23T10:00:46Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
    "u": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
@@ -291,7 +363,7 @@
    "v": "elev"
   },
   {
-   "t": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+   "t": "Quest Diagnostics breach: 2.45 million patients notified",
    "u": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
    "s": "Malwarebytes",
    "d": "2026-12-21T11:59:00Z",
