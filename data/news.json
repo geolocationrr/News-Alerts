@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-24T02:11:15Z",
+ "updated": "2026-12-24T09:06:44Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets",
+   "u": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-24T03:53:36Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
+   "u": "https://cybersecuritynews.com/casio-yotpo-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-24T02:53:01Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "Casio says Yotpo breach exposed 1.35 million customer records",
    "u": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
