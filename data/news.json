@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-24T09:06:44Z",
+ "updated": "2026-12-24T16:42:22Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
+   "u": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
+   "s": "Cyber Security News",
+   "d": "2026-12-24T15:30:57Z",
+   "c": "ai",
+   "v": "crit"
+  },
+  {
+   "t": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+   "u": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/",
+   "s": "Cyber Security News",
+   "d": "2026-12-24T14:32:16Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "u": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "s": "The Hacker News",
+   "d": "2026-12-24T14:09:37Z",
+   "c": "payments",
+   "v": "elev"
+  },
+  {
+   "t": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "u": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-24T14:00:43Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "u": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "s": "Dark Reading",
+   "d": "2026-12-24T14:00:33Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "u": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "s": "BleepingComputer",
+   "d": "2026-12-24T13:02:50Z",
+   "c": "ai",
+   "v": "crit"
+  },
+  {
+   "t": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "u": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "s": "SecurityWeek",
+   "d": "2026-12-24T12:19:04Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets",
    "u": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
