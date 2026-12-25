@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-25T09:18:47Z",
+ "updated": "2026-12-25T16:44:29Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
+   "u": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-25T15:23:10Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+   "u": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-25T12:45:18Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Singapore healthcare data breach impacts 1.1 million people",
    "u": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
