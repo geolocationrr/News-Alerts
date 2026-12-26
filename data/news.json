@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-25T21:48:01Z",
+ "updated": "2026-12-26T01:59:30Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Zoom: Announcing IP Address Changes: December 25, 2026 (No Operational Impact)",
+   "u": "https://www.zoomstatus.com/incidents/x4dbprbvgy72",
+   "s": "Zoom",
+   "d": "2026-12-26T07:59:00Z",
+   "c": "outage",
+   "v": "info"
+  },
   {
    "t": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
    "u": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
