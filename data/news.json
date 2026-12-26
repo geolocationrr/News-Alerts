@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:08:52Z",
+ "updated": "2026-12-26T19:32:38Z",
  "feeds_ok": 18,
  "items": [
   {
@@ -2257,14 +2257,6 @@
    "d": "2026-11-17T01:00:31Z",
    "c": "outage",
    "v": "elev"
-  },
-  {
-   "t": "Slack: Incident: Trouble loading Slack and saving changes.",
-   "u": "https://slack-status.com/2026-11/b8bb993128ac94f5",
-   "s": "Slack",
-   "d": "2026-11-11T18:58:05Z",
-   "c": "outage",
-   "v": "info"
   }
  ]
 }
