@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-26T08:28:28Z",
+ "updated": "2026-12-26T15:08:52Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+   "u": "https://cybersecuritynews.com/nexi-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-26T13:22:23Z",
+   "c": "payments",
+   "v": "crit"
+  },
+  {
+   "t": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "s": "The Hacker News",
+   "d": "2026-12-26T08:47:44Z",
+   "c": "payments",
+   "v": "crit"
+  },
   {
    "t": "Zoom: Announcing IP Address Changes: December 25, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/x4dbprbvgy72",
