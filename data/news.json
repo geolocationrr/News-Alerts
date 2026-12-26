@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-26T01:59:30Z",
+ "updated": "2026-12-26T08:28:28Z",
  "feeds_ok": 18,
  "items": [
   {
    "t": "Zoom: Announcing IP Address Changes: December 25, 2026 (No Operational Impact)",
    "u": "https://www.zoomstatus.com/incidents/x4dbprbvgy72",
    "s": "Zoom",
-   "d": "2026-12-26T07:59:00Z",
+   "d": "2026-12-26T08:00:07Z",
    "c": "outage",
    "v": "info"
+  },
+  {
+   "t": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "s": "The Hacker News",
+   "d": "2026-12-26T06:46:11Z",
+   "c": "payments",
+   "v": "crit"
   },
   {
    "t": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
