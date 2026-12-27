@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T02:42:34Z",
+ "updated": "2026-12-27T09:45:40Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+   "u": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+   "s": "Cyber Security News",
+   "d": "2026-12-27T05:50:22Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
    "u": "https://cybersecuritynews.com/nexi-data-breach/",
