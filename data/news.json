@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-27T09:45:40Z",
+ "updated": "2026-12-27T16:46:12Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Vodafone data breach exposes banking details of some UK customers",
+   "u": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-27T16:40:59Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Rogers warns of data breach impacting internet and TV customers",
+   "u": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "s": "BleepingComputer",
+   "d": "2026-12-27T15:37:46Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
    "u": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
