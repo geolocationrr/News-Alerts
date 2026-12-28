@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-28T08:40:23Z",
+ "updated": "2026-12-28T19:42:20Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "u": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "s": "The Hacker News",
+   "d": "2026-12-28T17:00:39Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Mistral AI discloses breach, asks users to rotate credentials",
+   "u": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-28T15:45:22Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "AWS: Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "u": "https://status.aws.amazon.com/",
+   "s": "AWS",
+   "d": "2026-12-28T14:14:43Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "u": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "s": "SecurityWeek",
+   "d": "2026-12-28T12:15:22Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "u": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "s": "SecurityWeek",
+   "d": "2026-12-28T09:04:53Z",
+   "c": "outage",
+   "v": "crit"
+  },
   {
    "t": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
    "u": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
