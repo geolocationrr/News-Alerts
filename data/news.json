@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-28T01:27:37Z",
+ "updated": "2026-12-28T08:40:23Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "u": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "s": "SecurityWeek",
+   "d": "2026-12-28T07:27:09Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "u": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "s": "SecurityWeek",
+   "d": "2026-12-28T05:41:08Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "s": "The Hacker News",
+   "d": "2026-12-28T04:34:56Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk",
+   "u": "https://cybersecuritynews.com/vodafone-uk-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-28T02:47:25Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "Vodafone data breach exposes banking details of some UK customers",
    "u": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
