@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-29T02:44:15Z",
- "feeds_ok": 17,
+ "updated": "2026-12-29T10:22:35Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "Citrix discloses breach, urges customers to rotate credentials",
+   "u": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-29T08:14:58Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "AhnLab Warns of Suspected AI-Assisted Attacks Stealing Cloud Credentials and Corporate Data",
+   "u": "https://cybersecuritynews.com/ai-assisted-attacks/",
+   "s": "Cyber Security News",
+   "d": "2026-12-29T08:02:31Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+   "u": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/",
+   "s": "Cyber Security News",
+   "d": "2026-12-29T06:28:51Z",
+   "c": "cloud",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+   "u": "https://cybersecuritynews.com/citrix-cloud-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-29T04:54:25Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "u": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "s": "The Hacker News",
+   "d": "2026-12-29T04:07:44Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "s": "The Hacker News",
+   "d": "2026-12-29T03:48:40Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "u": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "s": "The Hacker News",
+   "d": "2026-12-29T03:17:05Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Zoom: Service Degradation Affecting Zoom Android clients downloaded through Intune.",
    "u": "https://www.zoomstatus.com/incidents/xz2dbg05ksc4",
@@ -27,7 +83,7 @@
    "v": "crit"
   },
   {
-   "t": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "t": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "u": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "s": "The Hacker News",
    "d": "2026-12-28T17:00:39Z",
@@ -2345,38 +2401,6 @@
    "d": "2026-11-19T20:14:15Z",
    "c": "breach",
    "v": "info"
-  },
-  {
-   "t": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/cold-relic-turns-one-cloud-breach-into-another",
-   "s": "Dark Reading",
-   "d": "2026-11-18T21:59:46Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
-   "u": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
-   "s": "Dark Reading",
-   "d": "2026-11-17T22:34:22Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-   "u": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "s": "Dark Reading",
-   "d": "2026-11-17T18:38:37Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Discord: Issues detected",
-   "u": "https://discordstatus.com/incidents/9x7ysmxtswkn",
-   "s": "Discord",
-   "d": "2026-11-17T01:00:31Z",
-   "c": "outage",
-   "v": "elev"
   }
  ]
 }
