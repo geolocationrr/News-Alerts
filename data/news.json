@@ -1,14 +1,22 @@
 {
- "updated": "2026-12-29T18:12:12Z",
+ "updated": "2026-12-29T23:50:27Z",
  "feeds_ok": 18,
  "items": [
   {
    "t": "Slack: Incident: Some users seeing outdated information in Slack",
    "u": "https://slack-status.com/2026-12/87c8bc26cc93e861",
    "s": "Slack",
-   "d": "2026-12-29T16:43:19Z",
+   "d": "2026-12-29T22:13:06Z",
    "c": "outage",
    "v": "info"
+  },
+  {
+   "t": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "s": "BleepingComputer",
+   "d": "2026-12-29T19:17:32Z",
+   "c": "ai",
+   "v": "elev"
   },
   {
    "t": "Hackers breached Citrix’s cloud service for managing work devices",
@@ -2393,14 +2401,6 @@
    "d": "2026-11-27T06:04:20Z",
    "c": "ai",
    "v": "elev"
-  },
-  {
-   "t": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "u": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "s": "The Hacker News",
-   "d": "2026-11-26T10:57:25Z",
-   "c": "breach",
-   "v": "info"
   }
  ]
 }
