@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-28T19:42:20Z",
- "feeds_ok": 18,
+ "updated": "2026-12-29T02:44:15Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "Zoom: Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+   "u": "https://www.zoomstatus.com/incidents/xz2dbg05ksc4",
+   "s": "Zoom",
+   "d": "2026-12-28T23:42:52Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Japan suspends some online services after My Number Portal breach",
+   "u": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-28T22:51:08Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Blackboard confirms security breach behind global LMS outage",
+   "u": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "s": "BleepingComputer",
+   "d": "2026-12-28T21:37:41Z",
+   "c": "outage",
+   "v": "crit"
+  },
   {
    "t": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
    "u": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
