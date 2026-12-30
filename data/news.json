@@ -1,21 +1,61 @@
 {
- "updated": "2026-12-30T04:42:51Z",
- "feeds_ok": 18,
+ "updated": "2026-12-30T12:30:31Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "GitHub: Delays in Actions runner group updates",
+   "u": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
+   "s": "GitHub",
+   "d": "2026-12-30T12:13:20Z",
+   "c": "outage",
+   "v": "elev"
+  },
+  {
+   "t": "Slack: Incident: Some users seeing outdated information in Slack",
+   "u": "https://slack-status.com/2026-12/87c8bc26cc93e861",
+   "s": "Slack",
+   "d": "2026-12-30T09:52:28Z",
+   "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "u": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-30T09:06:43Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "u": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "s": "SecurityWeek",
+   "d": "2026-12-30T08:22:42Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "u": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "s": "SecurityWeek",
+   "d": "2026-12-30T07:23:20Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "u": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "s": "The Hacker News",
+   "d": "2026-12-30T05:18:45Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
    "u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
    "s": "The Hacker News",
    "d": "2026-12-30T02:38:42Z",
    "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Slack: Incident: Some users seeing outdated information in Slack",
-   "u": "https://slack-status.com/2026-12/87c8bc26cc93e861",
-   "s": "Slack",
-   "d": "2026-12-29T22:13:06Z",
-   "c": "outage",
    "v": "info"
   },
   {
@@ -2359,46 +2399,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
    "s": "BleepingComputer",
    "d": "2026-11-30T21:26:26Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "u": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "s": "BleepingComputer",
-   "d": "2026-11-30T20:18:59Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "u": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-   "s": "Dark Reading",
-   "d": "2026-11-30T19:36:32Z",
-   "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "u": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "s": "The Hacker News",
-   "d": "2026-11-30T16:02:56Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "u": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "s": "The Hacker News",
-   "d": "2026-11-30T15:16:38Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Hackers trigger password resets in College Board breach",
-   "u": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
-   "s": "Malwarebytes",
-   "d": "2026-11-30T12:16:32Z",
    "c": "breach",
    "v": "info"
   }
