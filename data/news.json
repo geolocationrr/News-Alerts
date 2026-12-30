@@ -1,21 +1,69 @@
 {
- "updated": "2026-12-30T12:30:31Z",
- "feeds_ok": 17,
+ "updated": "2026-12-30T20:00:18Z",
+ "feeds_ok": 18,
  "items": [
   {
    "t": "GitHub: Delays in Actions runner group updates",
    "u": "https://www.githubstatus.com/incidents/2cybvqg9d47d",
    "s": "GitHub",
-   "d": "2026-12-30T12:13:20Z",
+   "d": "2026-12-30T16:21:37Z",
    "c": "outage",
    "v": "elev"
+  },
+  {
+   "t": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "u": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "s": "BleepingComputer",
+   "d": "2026-12-30T15:26:18Z",
+   "c": "cloud",
+   "v": "info"
   },
   {
    "t": "Slack: Incident: Some users seeing outdated information in Slack",
    "u": "https://slack-status.com/2026-12/87c8bc26cc93e861",
    "s": "Slack",
-   "d": "2026-12-30T09:52:28Z",
+   "d": "2026-12-30T14:43:29Z",
    "c": "outage",
+   "v": "info"
+  },
+  {
+   "t": "Apache Software Foundation discloses breach, resets credentials",
+   "u": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "s": "BleepingComputer",
+   "d": "2026-12-30T13:58:29Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "u": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "s": "The Record",
+   "d": "2026-12-30T13:00:00Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges",
+   "u": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
+   "s": "Cyber Security News",
+   "d": "2026-12-30T12:50:12Z",
+   "c": "cloud",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages",
+   "u": "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/",
+   "s": "Cyber Security News",
+   "d": "2026-12-30T11:18:47Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk",
+   "u": "https://cybersecuritynews.com/mistral-ai-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-30T10:29:57Z",
+   "c": "breach",
    "v": "info"
   },
   {
@@ -2352,54 +2400,6 @@
    "s": "GitHub",
    "d": "2026-12-01T16:59:04Z",
    "c": "outage",
-   "v": "info"
-  },
-  {
-   "t": "Bipartisan lawmakers press ID verification companies on Nexus breach",
-   "u": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
-   "s": "CyberScoop",
-   "d": "2026-12-01T16:58:35Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "easyDNS Data Breach Impacts Customer Information",
-   "u": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-   "s": "SecurityWeek",
-   "d": "2026-12-01T13:37:38Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "u": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "s": "The Hacker News",
-   "d": "2026-12-01T12:36:27Z",
-   "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-   "u": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-   "s": "SecurityWeek",
-   "d": "2026-12-01T11:22:16Z",
-   "c": "cloud",
-   "v": "elev"
-  },
-  {
-   "t": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "u": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "s": "The Hacker News",
-   "d": "2026-12-01T06:26:48Z",
-   "c": "ai",
-   "v": "elev"
-  },
-  {
-   "t": "Turnitin confirms student data exposed in education platform breach",
-   "u": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "s": "BleepingComputer",
-   "d": "2026-11-30T21:26:26Z",
-   "c": "breach",
    "v": "info"
   }
  ]
