@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-31T08:15:59Z",
- "feeds_ok": 18,
+ "updated": "2026-12-31T16:37:14Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "u": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "s": "BleepingComputer",
+   "d": "2026-12-31T16:14:11Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "u": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "s": "BleepingComputer",
+   "d": "2026-12-31T15:49:47Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "u": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "s": "The Hacker News",
+   "d": "2026-12-31T15:17:26Z",
+   "c": "breach",
+   "v": "elev"
+  },
+  {
+   "t": "Zoho confirms data breach after hackers compromise employee accounts",
+   "u": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "s": "BleepingComputer",
+   "d": "2026-12-31T14:45:30Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "u": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "s": "The Hacker News",
+   "d": "2026-12-31T11:54:01Z",
+   "c": "cloud",
+   "v": "elev"
+  },
+  {
+   "t": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "u": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "s": "SecurityWeek",
+   "d": "2026-12-31T10:11:07Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
    "u": "https://cybersecuritynews.com/zoho-data-breach/",
@@ -2353,54 +2401,6 @@
    "d": "2026-12-02T15:45:00Z",
    "c": "outage",
    "v": "crit"
-  },
-  {
-   "t": "MCP OAuth Flaws Could Let Hackers Hijack AI-Connected Accounts With One Click",
-   "u": "https://cybersecuritynews.com/mcp-oauth-flaws/",
-   "s": "Cyber Security News",
-   "d": "2026-12-02T14:52:59Z",
-   "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "u": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "s": "SecurityWeek",
-   "d": "2026-12-02T13:11:38Z",
-   "c": "breach",
-   "v": "elev"
-  },
-  {
-   "t": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-   "u": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-   "s": "SecurityWeek",
-   "d": "2026-12-02T10:55:11Z",
-   "c": "ai",
-   "v": "elev"
-  },
-  {
-   "t": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-   "u": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "s": "SecurityWeek",
-   "d": "2026-12-02T08:15:56Z",
-   "c": "breach",
-   "v": "elev"
-  },
-  {
-   "t": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "u": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "s": "The Hacker News",
-   "d": "2026-12-02T06:22:12Z",
-   "c": "ai",
-   "v": "elev"
-  },
-  {
-   "t": "GitHub: Increased latency for GitHub notifications",
-   "u": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
-   "s": "GitHub",
-   "d": "2026-12-01T23:12:41Z",
-   "c": "outage",
-   "v": "elev"
   }
  ]
 }
