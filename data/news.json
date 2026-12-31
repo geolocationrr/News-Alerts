@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-31T01:12:12Z",
+ "updated": "2026-12-31T08:15:59Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
+   "u": "https://cybersecuritynews.com/zoho-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2026-12-31T02:44:39Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "s": "The Hacker News",
+   "d": "2026-12-31T01:18:44Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "s": "The Hacker News",
+   "d": "2026-12-31T01:14:13Z",
+   "c": "ai",
+   "v": "elev"
+  },
   {
    "t": "GitHub: Run start delays for Actions runners",
    "u": "https://www.githubstatus.com/incidents/7tc25rmr251l",
@@ -2376,30 +2400,6 @@
    "s": "GitHub",
    "d": "2026-12-01T23:12:41Z",
    "c": "outage",
-   "v": "elev"
-  },
-  {
-   "t": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "u": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "s": "BleepingComputer",
-   "d": "2026-12-01T21:59:05Z",
-   "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "GitHub: Intermittent Issues with Release Downloads",
-   "u": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
-   "s": "GitHub",
-   "d": "2026-12-01T20:27:42Z",
-   "c": "outage",
-   "v": "elev"
-  },
-  {
-   "t": "Canada says AI-driven attack breached its export permit system",
-   "u": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "s": "BleepingComputer",
-   "d": "2026-12-01T18:07:57Z",
-   "c": "ai",
    "v": "elev"
   }
  ]
