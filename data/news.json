@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T16:37:14Z",
- "feeds_ok": 17,
+ "updated": "2026-12-31T22:27:20Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
+   "u": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+   "s": "Cyber Security News",
+   "d": "2026-12-31T17:33:02Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows",
+   "u": "https://cybersecuritynews.com/github-actions-security-flaw/",
+   "s": "Cyber Security News",
+   "d": "2026-12-31T17:20:01Z",
+   "c": "cloud",
+   "v": "info"
+  },
   {
    "t": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "u": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -41,6 +57,14 @@
    "d": "2026-12-31T11:54:01Z",
    "c": "cloud",
    "v": "elev"
+  },
+  {
+   "t": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+   "u": "https://cybersecuritynews.com/xchanging-cyberattack/",
+   "s": "Cyber Security News",
+   "d": "2026-12-31T10:36:33Z",
+   "c": "breach",
+   "v": "info"
   },
   {
    "t": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
@@ -2377,30 +2401,6 @@
    "d": "2026-12-02T20:51:24Z",
    "c": "outage",
    "v": "info"
-  },
-  {
-   "t": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "u": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "s": "BleepingComputer",
-   "d": "2026-12-02T19:30:57Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Foxconn confirms security breach after hackers demand $15 million",
-   "u": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "s": "BleepingComputer",
-   "d": "2026-12-02T19:28:48Z",
-   "c": "breach",
-   "v": "elev"
-  },
-  {
-   "t": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-   "u": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-   "s": "The Record",
-   "d": "2026-12-02T15:45:00Z",
-   "c": "outage",
-   "v": "crit"
   }
  ]
 }
