@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T22:27:20Z",
- "feeds_ok": 18,
+ "updated": "2027-01-01T03:02:10Z",
+ "feeds_ok": 17,
  "items": [
+  {
+   "t": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "u": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "s": "The Hacker News",
+   "d": "2027-01-01T02:03:26Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
    "u": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
@@ -2392,14 +2400,6 @@
    "s": "BleepingComputer",
    "d": "2026-12-02T21:06:22Z",
    "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "GitHub: Incident with Webhooks and Actions",
-   "u": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
-   "s": "GitHub",
-   "d": "2026-12-02T20:51:24Z",
-   "c": "outage",
    "v": "info"
   }
  ]
