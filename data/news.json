@@ -1,7 +1,47 @@
 {
- "updated": "2027-01-01T03:02:10Z",
- "feeds_ok": 17,
+ "updated": "2027-01-01T11:37:10Z",
+ "feeds_ok": 18,
  "items": [
+  {
+   "t": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "u": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "s": "The Hacker News",
+   "d": "2027-01-01T11:30:00Z",
+   "c": "ai",
+   "v": "elev"
+  },
+  {
+   "t": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "s": "The Hacker News",
+   "d": "2027-01-01T07:02:29Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "u": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "s": "The Hacker News",
+   "d": "2027-01-01T06:54:38Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+   "u": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+   "s": "Cyber Security News",
+   "d": "2027-01-01T05:26:30Z",
+   "c": "breach",
+   "v": "info"
+  },
+  {
+   "t": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+   "u": "https://cybersecuritynews.com/zapier-data-breach/",
+   "s": "Cyber Security News",
+   "d": "2027-01-01T03:29:05Z",
+   "c": "breach",
+   "v": "info"
+  },
   {
    "t": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
    "u": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
@@ -2361,46 +2401,6 @@
    "d": "2026-12-03T16:15:00Z",
    "c": "breach",
    "v": "elev"
-  },
-  {
-   "t": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
-   "u": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
-   "s": "Cyber Security News",
-   "d": "2026-12-03T12:04:00Z",
-   "c": "cloud",
-   "v": "info"
-  },
-  {
-   "t": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
-   "u": "https://cybersecuritynews.com/european-commission-it-outage/",
-   "s": "Cyber Security News",
-   "d": "2026-12-03T11:05:57Z",
-   "c": "outage",
-   "v": "crit"
-  },
-  {
-   "t": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "u": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "s": "BleepingComputer",
-   "d": "2026-12-03T09:08:34Z",
-   "c": "breach",
-   "v": "info"
-  },
-  {
-   "t": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "u": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "s": "BleepingComputer",
-   "d": "2026-12-02T22:32:39Z",
-   "c": "breach",
-   "v": "elev"
-  },
-  {
-   "t": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "u": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "s": "BleepingComputer",
-   "d": "2026-12-02T21:06:22Z",
-   "c": "cloud",
-   "v": "info"
   }
  ]
 }
