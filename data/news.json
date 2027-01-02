@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-02T07:26:47Z",
+ "updated": "2027-01-02T14:44:14Z",
  "feeds_ok": 18,
  "items": [
+  {
+   "t": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "u": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "s": "The Hacker News",
+   "d": "2027-01-02T12:00:38Z",
+   "c": "breach",
+   "v": "elev"
+  },
   {
    "t": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
    "u": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
@@ -2393,14 +2401,6 @@
    "d": "2026-12-03T20:50:06Z",
    "c": "breach",
    "v": "info"
-  },
-  {
-   "t": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-   "u": "https://therecord.media/france-cyberattack-bred-breach",
-   "s": "The Record",
-   "d": "2026-12-03T16:15:00Z",
-   "c": "breach",
-   "v": "elev"
   }
  ]
 }
